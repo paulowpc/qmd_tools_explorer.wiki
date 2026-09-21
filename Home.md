@@ -1,11 +1,12 @@
-# QMD Tools Explorer
-
 <p align="center">
   <img src="https://data.inpe.br/queimadas/design-system/files/LogoINPEQmd.svg" width="350">
 </p>
 
-<p align="center">
-  <strong>Exploração de imagens e dados geoespaciais diretamente no QGIS</strong>
+
+
+# QMD Tools Explorer
+<p align="left">
+  <strong> Exploração de imagens e dados geoespaciais diretamente no QGIS</strong>
 </p>
 
 ---
