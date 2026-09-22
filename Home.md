@@ -174,7 +174,7 @@ O QMD Tools Explorer utiliza e integra recursos relacionados à infraestrutura d
 
 ## Versão
 
-**QMD Tools Explorer — versão 0.1.0**
+**QMD Tools Explorer — versão 0.1.1**
 
 Desenvolvido por **Paulo W. P. da Cunha**.
 
